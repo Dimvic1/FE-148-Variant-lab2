@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="HTML5, CSS, таблиця">
+    <meta name="description" content="Лабораторна робота №2">
+    <title>Якубов Д.В. — ІП-45</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        td {
+            border: 2px solid black;
+            height: 50px;
+            text-align: center;
+        }
+
+        tr:nth-child(1) {
+            background-color: #488f8f;
+            color: #000000;
+        }
+
+        tr:nth-child(2) {
+            background-color: #f5f548;
+            color: #000000;
+        }
+
+        tr:nth-child(1):hover {
+            background-color: #f5f548;
+        }
+
+        tr:nth-child(2):hover {
+            background-color: #488f8f;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Завдання 1 таблиця</h1>
+
+    <table>
+        <colgroup>
+            <col style="width: 12.5%">
+            <col style="width: 12.5%">
+            <col style="width: 25%">
+            <col style="width: 25%">
+            <col style="width: 25%">
+        </colgroup>
+
+        <tr>
+            <td>Якубов</td>
+            <td>Дмитро</td>
+            <td rowspan="2">Вікторович</td>
+            <td></td>
+            <td rowspan="2">Варіант 148</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">ІП-45</td>
+            <td>Лабораторна 2</td>
+        </tr>
+
+        <tr>
+            <td colspan="2"></td>
+            <td colspan="3"></td>
+        </tr>
+    </table>
+
+    <h2>Завдання 2. Зображення</h2>
+
+    <div class="figures">
+        <div>
+            <h3>Position</h3>
+            <div class="position-container">
+                <div class="position-square1"></div>
+                <div class="position-square2"></div>
+            </div>
+        </div>
+
+    <div>
+        <h3>Transform</h3>
+        <div class="transform-container">
+                <div class="transform-square1"></div>
+                <div class="transform-square2"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

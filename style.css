@@ -1,0 +1,55 @@
+.position-square1,
+.position-square2,
+.transform-square1,
+.transform-square2 {
+    width: 110px;
+    height: 110px;
+    border: 6px solid black;
+    border-radius: 22px;
+    box-sizing: border-box;
+}
+
+.figures {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* Position */
+
+.position-container {
+    position: relative;
+    width: 180px;
+    height: 180px;
+}
+
+.position-square1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #efb484;
+}
+
+.position-square2 {
+    position: absolute;
+    top: 53px;
+    left: 53px;
+    background-color: rgba(150, 55, 55, 0.5);
+}
+
+
+/* Transform */
+
+.transform-container {
+    width: 180px;
+    height: 180px;
+}
+
+.transform-square1 {
+    background-color: #efb484;
+}
+
+.transform-square2 {
+    background-color: rgba(150, 55, 55, 0.5);
+    transform: translate(53px, -57px);
+}
